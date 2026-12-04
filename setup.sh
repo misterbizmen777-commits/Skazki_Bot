@@ -1,9 +1,9 @@
 #!/usr/bin/env bash
 # Установка и обновление сказочного бота на сервере (Ubuntu).
-# Использование: bash setup.sh <адрес git-репозитория>
+# Использование: bash setup.sh [адрес git-репозитория]
 set -euo pipefail
 
-REPO="${1:?Укажите адрес репозитория}"
+REPO="${1:-}"
 DIR=/opt/skazki
 
 if ! command -v docker >/dev/null; then
